@@ -1,0 +1,1 @@
+{"name":"xiaohongshu-mcp","private":true,"scripts":{"deploy":"npx wrangler deploy","dev":"npx wrangler dev","test":"node test/test.mjs"},"type":"module","version":"1.0.0"}

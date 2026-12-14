@@ -1,0 +1,8 @@
+name = "xiaohongshu-mcp"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+workers_dev = true
+
+[vars]
+XHS_PUBLIC_FALLBACK = "1"
+# Secret: npx wrangler secret put MCP_API_KEY
